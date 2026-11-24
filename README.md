@@ -1,12 +1,12 @@
-# Actividad Práctica — Instalación de n8n y Primer "Hola Mundo"
+# Instalación de n8n y primer flujo de automatización
 
 ## Objetivo de la actividad
 El objetivo de esta actividad es realizar la instalación funcional de n8n en el computador y construir un primer flujo de automatización sencillo ("Hola Mundo"), documentando detalladamente todo el proceso.
 
 ---
 
-## Integrantes
-- **Juana [Apellido]** - juana@email.com
+## Autor
+- Juan José Acevedo Morales
 
 ---
 
@@ -28,7 +28,7 @@ Instalación usando Docker Desktop y docker compose. Este método es más profes
 
 ### Problema 1: Docker no reconocido en WSL
 
-**Error:**
+El comando `docker` no se reconocía dentro de la distribución de Linux.
 
 **Solución:**
 - Abrir Docker Desktop en Windows
@@ -45,7 +45,7 @@ Instalación usando Docker Desktop y docker compose. Este método es más profes
 ## Workflow "Hola Mundo"
 
 ### Descripción
-Workflow básico compuesto por un **Trigger Manual** y un nodo que genera un mensaje de confirmación.
+Workflow básico compuesto por un **Webhook**, un nodo **Set** que genera el mensaje y un nodo de **Discord** que lo envía.
 
 ### Nodos utilizados
 
@@ -57,7 +57,7 @@ Workflow básico compuesto por un **Trigger Manual** y un nodo que genera un men
 - **Tipo:** Set Node
 - **Función:** Generar el mensaje "Hola soy n8n"
 
-#### Nodo 3:discord:
+#### Nodo 3: Discord
 - **Tipo:** Send a message
 - **Función:** Generar el mensaje "Hola soy n8n"
 
@@ -71,7 +71,7 @@ Workflow básico compuesto por un **Trigger Manual** y un nodo que genera un men
 
 ## Integracion de docker
 
-![Captura 2](Capturas/Captura3.png)
+![Integración con Docker](Capturas/Captura3.png)
 
 ## Reflexión Técnica
 
@@ -110,4 +110,3 @@ Lo más desafiante fue configurar correctamente la integración entre Docker Des
 ## Conclusiones
 
 La instalación de n8n mediante Docker resultó ser una opción eficiente y profesional. A pesar de los desafíos iniciales con la configuración de WSL2, una vez resueltos, el proceso fue fluido. La creación del primer workflow "Hola Mundo" permitió comprender la lógica de funcionamiento de n8n y su potencial para automatizar tareas. Las integraciones adicionales como Discord demuestran la versatilidad de la plataforma.
-
